@@ -14,7 +14,7 @@ If a real key was previously placed in chat/tool calls, rotate it in RevenueCat 
 
 ## Setup
 
-Requirements: Node.js 20+, a RevenueCat project, and its scoped V2 secret key. [RevenueCat documents key creation and permissions](https://www.revenuecat.com/docs/api-v2). The adapter performs no writes, payments, customer changes, or account setup.
+Requirements: Node.js 22.20+, a RevenueCat project, and its scoped V2 secret key. [RevenueCat documents key creation and permissions](https://www.revenuecat.com/docs/api-v2). The adapter performs no writes, payments, customer changes, or account setup.
 
 ```sh
 git clone https://github.com/gbrussich52/revenuecat-mcp
