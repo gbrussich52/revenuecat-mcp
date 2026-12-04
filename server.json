@@ -1,0 +1,34 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.gbrussich52/revenuecat-analytics-mcp",
+  "description": "Read-only local adapter for RevenueCat Charts API: MRR, churn, revenue and conversion.",
+  "version": "2.0.2",
+  "repository": {
+    "url": "https://github.com/gbrussich52/revenuecat-mcp",
+    "source": "github"
+  },
+  "packages": [
+    {
+      "registryType": "npm",
+      "identifier": "revenuecat-analytics-mcp",
+      "version": "2.0.2",
+      "transport": {
+        "type": "stdio"
+      },
+      "environmentVariables": [
+        {
+          "name": "REVENUECAT_API_KEY",
+          "description": "RevenueCat V2 secret key with charts read permissions",
+          "isRequired": true,
+          "isSecret": true
+        },
+        {
+          "name": "REVENUECAT_PROJECT_ID",
+          "description": "RevenueCat project ID the server is limited to",
+          "isRequired": true,
+          "isSecret": false
+        }
+      ]
+    }
+  ]
+}
