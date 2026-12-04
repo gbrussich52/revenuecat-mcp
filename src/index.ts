@@ -20,7 +20,7 @@ import {
   Tool,
 } from "@modelcontextprotocol/sdk/types.js";
 
-export const VERSION = "2.0.1";
+export const VERSION = "2.0.2";
 const RC_API_BASE = "https://api.revenuecat.com/v2";
 
 // ── Types ─────────────────────────────────────────────────────────────────────

@@ -31,3 +31,11 @@ jobs:
       - run: npm test
       - run: npm audit --audit-level=moderate
       - run: npm publish --access public --provenance
+      # List the same version in the official MCP Registry. The io.github.gbrussich52
+      # namespace is proved by this workflow's GitHub OIDC token, so no secret is stored.
+      - name: Install mcp-publisher
+        run: curl -sSfL https://github.com/modelcontextprotocol/registry/releases/download/v1.8.21/mcp-publisher_linux_amd64.tar.gz | tar xz mcp-publisher
+      - name: Check server.json version matches package.json
+        run: test "$(node -p 'require("./server.json").version')" = "$(node -p 'require("./package.json").version')"
+      - run: ./mcp-publisher login github-oidc
+      - run: ./mcp-publisher publish

@@ -1,5 +1,9 @@
 # Changelog
 
+## 2.0.2 — 2026-12-04
+
+Listing metadata only, no code change. Adds an MIT LICENSE file (the package already declared MIT), `mcpName` and `server.json` for the official MCP Registry, and a registry publish step that runs after the npm publish on a version tag.
+
 ## 2.0.0 — 2026-10-29
 
 Breaking security repair: the old tools required an API key and project ID in model-facing arguments. They now use only trusted `REVENUECAT_API_KEY` and `REVENUECAT_PROJECT_ID` process configuration, reject legacy/unknown arguments, and pin all reads to one configured project. Missing configuration fails closed. Existing users must migrate their host configuration and rotate any previously disclosed key.

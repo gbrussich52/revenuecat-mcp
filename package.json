@@ -1,7 +1,8 @@
 {
   "name": "revenuecat-analytics-mcp",
-  "version": "2.0.1",
-  "description": "MCP server for RevenueCat Charts API \u2014 ask your AI agent about MRR, churn, revenue, and more",
+  "version": "2.0.2",
+  "mcpName": "io.github.gbrussich52/revenuecat-analytics-mcp",
+  "description": "MCP server for RevenueCat Charts API — ask your AI agent about MRR, churn, revenue, and more",
   "main": "dist/index.js",
   "bin": {
     "revenuecat-analytics-mcp": "dist/index.js"
