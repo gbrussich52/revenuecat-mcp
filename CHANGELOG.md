@@ -1,5 +1,9 @@
 # Changelog
 
+## Unreleased
+
+- Raise the `engines.node` floor from `>=20` to `>=22.20`. Node 20 is end of life and cannot negotiate hybrid ML-KEM TLS. This is a packaging constraint only; no runtime behavior changes. Not published yet.
+
 ## 2.0.0 — 2026-10-29
 
 Breaking security repair: the old tools required an API key and project ID in model-facing arguments. They now use only trusted `REVENUECAT_API_KEY` and `REVENUECAT_PROJECT_ID` process configuration, reject legacy/unknown arguments, and pin all reads to one configured project. Missing configuration fails closed. Existing users must migrate their host configuration and rotate any previously disclosed key.
